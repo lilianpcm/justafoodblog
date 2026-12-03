@@ -37,6 +37,7 @@ ErrorDocument 404 /404.html
 
   # 4) URLs antigas com destino definido em src/_data/redirects.csv
   RewriteRule ^simsim-balls-are-probably-the-simplest-dessert-from-uganda-to-prepare-and-heres-how-you-can-do-it/?$ /recipes/ [R=301,L]
+  RewriteRule ^shop/?$ /printables/ [R=301,L]
 
   # 5) Feed do blog antigo (WordPress) -> feed novo (equivalente de verdade)
   RewriteRule ^feed/?$ /feed.xml [R=301,L]

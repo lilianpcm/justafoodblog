@@ -6,5 +6,14 @@
   <description>Food guides, 7-day meal plans, recipes and free printables, built on guidance from health institutions and ready for the kitchen and the grocery store.</description>
   <language>en-us</language>
   <atom:link href="https://www.justafoodblog.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Diverticulitis Diet: Foods to Eat and Avoid (Free Printable PDF)</title>
+    <link>https://www.justafoodblog.com/blog/gut-digestion/diverticulitis-diet/</link>
+    <guid isPermaLink="true">https://www.justafoodblog.com/blog/gut-digestion/diverticulitis-diet/</guid>
+    <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    <description>What to eat during a diverticulitis flare-up, food by food: eat, limit (with portions) and avoid, a 7-day snack plan and a free printable PDF.</description>
+    <enclosure url="https://www.justafoodblog.com/assets/img/diverticulitis-diet-01c2b5-1200.jpg" type="image/jpeg" length="0"/>
+    <media:content url="https://www.justafoodblog.com/assets/img/diverticulitis-diet-01c2b5-1200.jpg" medium="image"/>
+  </item>
 </channel>
 </rss>
