@@ -1,0 +1,37 @@
+---
+permalink: /blog/
+layout: layouts/base.njk
+crumb: "Blog"
+gate: posts
+title: "Blog"
+seo_title: "Food Blog: What to Eat With Digestive and Chronic Conditions"
+description: "Food guides by health condition, with eat, limit and avoid lists, snack plans and free printable PDFs, checked against health institutions."
+---
+{# Hub do blog (Lilian, 03/12/2026): igual ao exercisenono. Os 6 grupos são as categorias em /blog/<grupo>/. #}
+{% import "components.njk" as c %}
+{% include "partials/breadcrumbs.njk" %}
+<header class="prose page-head">
+  <h1>Blog</h1>
+  <p class="promise">Food guides by health condition: what to eat, what to limit and what to avoid, with free printables and the sources on every page.</p>
+</header>
+<div class="wrap section">
+  {% set shown = [] %}
+  {% for cat in catalog.catList %}{% if cat.status != "off" %}{% set _ = shown.push(cat) %}{% endif %}{% endfor %}
+  {% if shown.length %}
+  <h2>Topics</h2>
+  <ul class="linklist" style="margin-bottom:var(--space-4)">
+    {% for cat in shown %}<li><a href="{{ cat.url }}">{{ cat.name }}</a> <span class="muted">({{ cat.conditionCount }})</span></li>{% endfor %}
+  </ul>
+  {% endif %}
+  <h2>Latest posts</h2>
+  {% set all = [] %}
+  {% for p in catalog.conditions %}{% if not p.placeholder %}{% set _ = all.push(p) %}{% endif %}{% endfor %}
+  {% for p in catalog.posts %}{% if not p.placeholder %}{% set _ = all.push(p) %}{% endif %}{% endfor %}
+  {% if all.length %}
+  <ul class="grid grid--3" style="margin-top:var(--space-3)">
+    {% for p in all %}<li>{{ c.postCard(p) }}</li>{% endfor %}
+  </ul>
+  {% else %}
+  <p>New posts are on the way.</p>
+  {% endif %}
+</div>

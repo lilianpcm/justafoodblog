@@ -12,12 +12,15 @@ layout: layouts/base.njk
   </header>
 
   <section class="wrap section" aria-labelledby="lists-h">
-    <h2 id="lists-h">Food lists in this group</h2>
+    <h2 id="lists-h">Posts in this group</h2>
     <ul class="grid grid--3" style="margin-top:var(--space-3)">
       {% for p in catalog.conditions %}{% if p.category == key %}<li>{{ c.postCard(p) }}</li>{% endif %}{% endfor %}
+      {% for p in catalog.posts %}{% if p.category == key %}<li>{{ c.postCard(p) }}</li>{% endif %}{% endfor %}
     </ul>
   </section>
 
+  {# O guia do grupo (texto, FAQ, fontes) só aparece com guide_ready: true (Lilian, 03/12/2026: guia quando o grupo tiver 3 posts). #}
+  {% if guide_ready %}
   <div class="prose">
     {% if key_takeaways %}{{ c.takeaways(key_takeaways) }}{% endif %}
     <div class="content">
@@ -27,4 +30,5 @@ layout: layouts/base.njk
     {{ c.sources(sources) }}
     {{ c.disclaimer(safety_note) }}
   </div>
+  {% endif %}
 </article>

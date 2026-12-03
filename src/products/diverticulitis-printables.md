@@ -1,5 +1,4 @@
 ---
-draft: true
 # Página de loja da diverticulitis (fase flare-up). Listings em pipeline/etsy_rascunhos_criados.csv (15/10/2026).
 # Descrição de cada listing = só o que está no arquivo (regra do CLAUDE.md). Bundle oferecido no PDF e no CTA = o maior que existe (B3).
 index: true
@@ -49,4 +48,4 @@ faq:
   - q: "Which stage of diverticulitis are these for?"
     a: "These lists are for a flare-up and the recovery days after it, when a low-fiber diet is usually recommended. Follow your doctor's advice on when to move back to high-fiber foods."
 ---
-These printables turn the low-fiber stage of a diverticulitis diet into lists you can stick on the fridge and take to the store. Read our [free guide to the diverticulitis diet](/diverticulitis-diet/) first, with a free printable sample.
+These printables turn the low-fiber stage of a diverticulitis diet into lists you can stick on the fridge and take to the store. Read our [free guide to the diverticulitis diet](/blog/gut-digestion/diverticulitis-diet/) first, with a free printable sample.

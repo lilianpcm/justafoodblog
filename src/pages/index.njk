@@ -24,7 +24,7 @@ seo_title: "Food Guides, Meal Plans and Recipes You Can Print | Just A Food Blog
       {% for p in catalog.conditions %}{% if loop.index <= 6 %}
       {% set cat = catalog.categories[p.category] %}
       <article class="card hcard" data-category="{{ p.category }}">
-        <a class="hcard__media" href="{{ p.url }}" tabindex="-1" aria-hidden="true">{{ img(p.card_image, "", { widths: [320, 480, 720], sizes: "(min-width: 960px) 350px, (min-width: 640px) 45vw, 92vw", eager: loop.first }) | safe }}</a>
+        <a class="hcard__media{% if p.hero_image %} hcard__media--photo{% endif %}" href="{{ p.url }}" tabindex="-1" aria-hidden="true">{{ img(p.hero_image or p.card_image, "", { widths: [320, 480, 720], sizes: "(min-width: 960px) 350px, (min-width: 640px) 45vw, 92vw", eager: loop.first }) | safe }}</a>
         <div class="hcard__body">
           <p class="hcard__date">{% if p.updated %}Updated {% endif %}<time datetime="{{ (p.updated or p.date) | isoDate }}">{{ (p.updated or p.date) | longDate }}</time></p>
           {{ c.catPill(cat) }}

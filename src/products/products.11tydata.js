@@ -1,9 +1,7 @@
-// Vale para todos os produtos desta pasta: layout e endereço /shop/<nome-do-arquivo>/
+// Produtos = só dados (Lilian, 03/12/2026): não geram página própria. Aparecem em /printables/ (âncora #<arquivo>) e nas caixas de CTA dos posts.
 export default {
-  layout: "layouts/product.njk",
-  type: "product",
   eleventyComputed: {
-    layout: (data) => (data.catalog?.products?.[data.page.fileSlug] ? data.layout : false),
-    permalink: (data) => (data.catalog?.products?.[data.page.fileSlug] ? `/shop/${data.page.fileSlug}/` : false),
+    layout: () => false,
+    permalink: () => false,
   },
 };

@@ -15,6 +15,11 @@ layout: layouts/base.njk
     <h1>{{ title }}</h1>
     {% include "partials/meta.njk" %}
   </header>
+  {% if hero_image %}
+  <figure class="prose post-hero">
+    {{ img(hero_image, hero_alt or title, { widths: [480, 720, 1080, 1360], sizes: "(min-width: 760px) 680px, 92vw", eager: true }) | safe }}
+  </figure>
+  {% endif %}
   <div class="prose">
     <p class="answer">{{ answer }}</p>
     {% if safety_box %}<p class="safety" role="note"><strong>Important:</strong> {{ safety_box }}</p>{% endif %}

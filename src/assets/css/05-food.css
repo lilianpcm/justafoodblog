@@ -58,3 +58,4 @@
 /* Texto branco em todo botao de fundo escuro (Lilian, 03/12: botoes vermelhos com texto azul). Vale dentro do texto (.prose) tambem. */
 .btn:not(.btn--light),a.btn:not(.btn--light),.prose a.btn:not(.btn--light),.content a.btn:not(.btn--light),a.btn:not(.btn--light):visited{color:#fff!important}
 .btn .icon{color:inherit}
+.hcard__media--photo{background:none}.hcard__media--photo img{mix-blend-mode:normal;object-fit:cover;padding:0;width:100%;height:100%}

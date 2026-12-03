@@ -92,7 +92,7 @@
 <article class="card product-card" data-category="{{ p.category }}">
   {{ img(p.cover, p.cover_alt, { widths: [320, 480, 720], sizes: "(min-width: 960px) 330px, (min-width: 640px) 45vw, 92vw", cls: "product-card__img" }) | safe }}
   <span class="pill" style="justify-self:start">{{ p.listings.length }} {{ "printable" if p.listings.length == 1 else "printables" }} · PDF</span>
-  <h3><a href="{{ p.url }}">{{ p.name }}</a></h3>
+  <h3><a href="{{ etsy(p.etsy_url, campaign, 'product-card') }}" rel="noopener">{{ p.name }}</a></h3>
   <p class="product-card__actions">
     <a class="btn" href="{{ etsy(p.etsy_url, campaign, 'product-card') }}" rel="noopener" data-etsy="product-card">Get it on Etsy {{ icon("arrow-right") | safe }}</a>
   </p>
@@ -103,10 +103,11 @@
 {% macro postCard(p) %}
 {% set cat = catalog.categories[p.category] %}
 <article class="card post-card" data-category="{{ p.category }}">
+  {% if p.hero_image %}<a class="post-card__media" href="{{ p.url }}" tabindex="-1" aria-hidden="true">{{ img(p.hero_image, "", { widths: [480, 720], sizes: "(min-width: 960px) 330px, (min-width: 640px) 45vw, 92vw" }) | safe }}</a>{% endif %}
   <p style="margin:0">{{ catPill(cat, false) }}</p>
   <h3><a href="{{ p.url }}">{{ p.title }}</a></h3>
   <p>{{ p.description }}</p>
-  <a class="post-card__more" href="{{ p.url }}">{{ "See the food list" if p.answer else "Read the answer" }}<span class="vh">: {{ p.title }}</span> {{ icon("arrow-right") | safe }}</a>
+  <a class="post-card__more" href="{{ p.url }}">Read the post<span class="vh">: {{ p.title }}</span> {{ icon("arrow-right") | safe }}</a>
 </article>
 {% endmacro %}
 

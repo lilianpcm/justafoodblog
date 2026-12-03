@@ -1,16 +1,18 @@
 ---
-draft: true
-# Página de condição. Amostra = alimentos da SELEÇÃO do pipeline que existem no food list à venda (flare-up, 24/11).
-title: "Diverticulitis Diet During a Flare-Up: Foods to Eat and Avoid"
-seo_title: "Diverticulitis Diet: Flare-Up Food List + Free Printable PDF"
+# Post do blog (era a página de condição; reestruturação aprovada pela Lilian em 03/12/2026). Amostra = alimentos do food list à venda (pdf_v2, 180 itens: 90/45/45).
+title: "Diverticulitis Diet: Foods to Eat and Avoid (Free Printable PDF)"
+seo_title: "Diverticulitis Diet: Foods to Eat and Avoid + Free Printable PDF"
 description: "What to eat during a diverticulitis flare-up, food by food: eat, limit (with portions) and avoid, a 7-day snack plan and a free printable PDF."
 keyword: "free printable diverticulitis diet pdf"
 condition_name: "Diverticulitis"
 category: gut
-date: 2026-11-24
+date: 2026-12-03
+hero_image: "blog/diverticulitis-diet.jpg"
+hero_alt: "Clear chicken broth, white rice, canned peaches, applesauce and a ripe banana on a kitchen table"
+og_image: "blog/diverticulitis-diet.jpg"
 answer: "During a diverticulitis flare-up, your doctor may suggest clear liquids for a few days, then low-fiber foods such as white rice, eggs, poultry, fish, canned fruit and well-cooked vegetables. Whole grains, beans, nuts, seeds and raw vegetables wait until symptoms settle. Once you recover, a high-fiber diet is the long-term goal."
 card_image: "foods/canned_peaches.png"
-sample_total: 135
+sample_total: 180
 sample:
   eat:
     - { name: "Clear broth", image: "foods/clear_broth.png" }
@@ -21,7 +23,7 @@ sample:
     - { name: "Canned peaches", image: "foods/canned_peaches.png" }
     - { name: "Ripe banana", image: "foods/ripe_banana.png" }
     - { name: "Cooked squash", image: "foods/squash.png" }
-    - { name: "Cooked yellow squash", image: "foods/cooked_yellow_squash.png" }
+    - { name: "White rice", image: "foods/white_rice.png" }
     - { name: "Turkey breast", image: "foods/turkey_breast.png" }
     - { name: "Baked cod", image: "foods/baked_cod.png" }
     - { name: "Egg whites", image: "foods/egg_whites.png" }
@@ -29,9 +31,9 @@ sample:
     - { name: "Prune juice", portion: "1/2 cup", image: "foods/prune_juice.png" }
     - { name: "Black tea", portion: "1 cup", image: "foods/black_tea.png" }
     - { name: "Quinoa", portion: "1/3 cup", image: "foods/quinoa.png" }
-    - { name: "Wheat crackers", portion: "6 pieces", image: "foods/wheat_crackers.png" }
+    - { name: "Crackers", portion: "6 pieces", image: "foods/wheat_crackers.png" }
     - { name: "Blueberries", portion: "1/4 cup", image: "foods/blueberries.png" }
-    - { name: "Cooked peppers", portion: "1/4 cup", image: "foods/cooked_peppers.png" }
+    - { name: "Soft peppers", portion: "1/4 cup", image: "foods/cooked_peppers.png" }
   avoid:
     - { name: "Bran cereal", image: "foods/bran_cereal.png" }
     - { name: "Seeded crackers", image: "foods/seeded_crackers.png" }
@@ -40,8 +42,8 @@ sample:
     - { name: "Almonds", image: "foods/almonds.png" }
     - { name: "Raw cabbage", image: "foods/cabbage.png" }
 free_pdf:
-  title: "Free printable: diverticulitis food list + 7-day snack plan"
-  text: "A one-page PDF with the foods above, illustrated, and a week of snacks for the low-fiber recovery stage. Print it for the fridge or take it to the store."
+  title: "Free printable: diverticulitis diet sheet (PDF)"
+  text: "A one-page diverticulitis diet sheet with the foods above, illustrated, and a 7-day snack plan for the low-fiber recovery stage. Print it for the fridge or take it to the store. A4 and US Letter, no email needed."
   a4: "/free/diverticulitis-diet-food-list-a4.pdf"
   letter: "/free/diverticulitis-diet-food-list-us-letter.pdf"
   image: "free/diverticulitis-diet-food-list-preview.png"
@@ -75,6 +77,10 @@ sources:
     url: "https://www.niddk.nih.gov/health-information/digestive-diseases/diverticulosis-diverticulitis/eating-diet-nutrition"
   - name: "Mayo Clinic: Diverticulitis diet"
     url: "https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/diverticulitis-diet/art-20048499"
+  - name: "Mayo Clinic: Clear liquid diet"
+    url: "https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/clear-liquid-diet/art-20048505"
+  - name: "NIDDK (National Institutes of Health): Treatment for Celiac Disease"
+    url: "https://www.niddk.nih.gov/health-information/digestive-diseases/celiac-disease/treatment"
   - name: "Mayo Clinic: Diverticulitis, can certain foods trigger an attack?"
     url: "https://www.mayoclinic.org/diverticulitis-diet/expert-answers/faq-20058293"
   - name: "Cleveland Clinic: What to eat and avoid on a diverticulitis diet"
@@ -99,11 +105,22 @@ A diverticulitis diet is not one fixed menu. What you eat changes with how you f
 
 Keep in mind that the evidence for restricting food during an attack is limited. The low-fiber stage is about comfort while symptoms settle; it does not treat the inflammation itself. For the long term, the AGA update recommends a high-quality diet, a healthy weight, physical activity and not smoking to lower the risk of another episode.
 
+## Clear liquid diet for diverticulitis: ideas for the first days
+
+If your doctor starts you on a clear liquid diet, everything you have should be see-through at room temperature. Mayo Clinic's list of clear liquids includes:
+
+- **Broth.** Clear chicken, beef or vegetable broth, or bouillon. Warm broth is the most "meal-like" option on a liquid day.
+- **Juice without pulp.** Apple, white grape and cranberry juice are on our list. Orange juice has pulp, so it waits.
+- **Gelatin and ice pops.** Plain gelatin and ice pops without fruit bits or pulp.
+- **Drinks.** Water, sports or electrolyte drinks, and tea or coffee without milk or cream. Ice chips also count.
+
+A simple clear liquid day might look like this: apple juice and tea in the morning, a mug of broth at lunch, gelatin in the afternoon, broth again at dinner and an ice pop in the evening, with water in between. Spread drinks through the day instead of having a lot at once. Because a clear fluid diet for diverticulitis is low in calories and protein, it is meant for a few days only, under your doctor's guidance.
+
 ## Why these foods are on each list
 
 Our flare-up list sorts foods by how much fiber and roughage they carry, so you can keep fiber low while symptoms settle.
 
-- **Grains and starches.** Refined grains such as white bread, white rice, cream of rice, plain bagels and mashed potato are on the eat side. Small portions of quinoa or wheat crackers sit on the limit side. Bran cereal, granola and seeded crackers wait until you recover.
+- **Grains and starches.** Refined grains such as white bread, white rice, cream of rice, plain bagels and mashed potato are on the eat side. Small portions of quinoa, oatmeal or crackers sit on the limit side. Bran cereal, granola and seeded crackers wait until you recover.
 - **Fruit.** Canned fruit, applesauce, ripe banana and peeled, soft fruit are easier to digest than whole fruit with skin. Berries are limited to a small portion because of their seeds and fiber.
 - **Vegetables.** Cooked, peeled and puréed vegetables, like squash and carrots, are on the eat side. Raw vegetables, raw cabbage and other leafy greens are avoided during a flare.
 - **Protein.** Eggs, skinless poultry and fish are low in fiber. Beans and chickpeas are high in fiber, so they move to the avoid side until you recover.
@@ -116,6 +133,23 @@ For years, people with diverticula were told to avoid nuts, seeds and popcorn, i
 A large study published in JAMA in 2008 followed 47,228 men for 18 years. Men who ate nuts at least twice a week had a 20% lower risk of diverticulitis, and men who ate popcorn at least twice a week had a 28% lower risk, compared with men who rarely ate them. The American Academy of Family Physicians now states that avoiding popcorn, nuts or seeds does not lower the risk of diverticulitis or its complications.
 
 So why are almonds and chia seeds on our avoid list? Only because the list is for a **flare-up**, when you keep fiber low. Once you have recovered, nuts and seeds can be part of a high-fiber diet.
+
+## Bland, low FODMAP or gluten-free: do you need them?
+
+You may see other diets suggested for diverticulitis. Here is how they compare with the low-fiber stage:
+
+- **Bland diet.** A bland diet for a diverticulitis flare-up overlaps a lot with a low-fiber diet: soft, simple, well-cooked foods. What matters most during recovery is keeping fiber and roughage low, so use the eat column as your guide and add spice only if it sits well with you.
+- **Low FODMAP diet.** There is no strong evidence that a low FODMAP diet prevents diverticulitis. Monash University, which developed the diet, says it may help only if you also have IBS-like symptoms, and it should be done with a FODMAP-trained dietitian.
+- **Gluten-free diet.** We did not find guidance from the NIDDK, Mayo Clinic or the AGA that recommends a gluten-free diet for diverticulitis. Gluten-free eating is the treatment for celiac disease. If you have celiac disease or gluten sensitivity as well, choose gluten-free versions of the low-fiber starches, such as white rice, rice noodles and rice cakes.
+
+## Diet after a diverticulitis flare-up
+
+When your symptoms are gone, the advice changes direction. The goal becomes more fiber, not less, to help prevent another episode:
+
+- Add one higher-fiber food every few days, such as oatmeal, a peeled pear or well-cooked lentils.
+- Move to whole grains, beans, fruit with the skin and raw vegetables over a few weeks.
+- Drink more water as your fiber goes up.
+- Aim for the NIDDK target of about 28 grams of fiber a day on a 2,000-calorie diet, or the amount your doctor suggests.
 
 <!--cta-->
 

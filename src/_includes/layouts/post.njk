@@ -1,12 +1,12 @@
 ---
 layout: layouts/base.njk
 ---
-{# Post de pergunta ("Is coffee OK with GERD?"): resposta direta, texto, CTA, FAQ, fontes. Sempre ligado a uma página de condição. #}
+{# Post do blog: resposta direta, texto, CTA (meio e fim), FAQ, fontes. "product" = produto do CTA; "condition" (opcional) liga a um post de condição. #}
 {% import "components.njk" as c %}
 {% set cat = catalog.categories[category] %}
 {% set cond = null %}
 {% for p in catalog.conditions %}{% if p.slug == condition %}{% set cond = p %}{% endif %}{% endfor %}
-{% set prod = catalog.products[cond.product] if cond else null %}
+{% set prod = catalog.products[product] if product else (catalog.products[cond.product] if cond else null) %}
 {% set parts = content.split("<!--cta-->") %}
 {% include "partials/breadcrumbs.njk" %}
 <article>
@@ -15,6 +15,11 @@ layout: layouts/base.njk
     <h1>{{ title }}</h1>
     {% include "partials/meta.njk" %}
   </header>
+  {% if hero_image %}
+  <figure class="prose post-hero">
+    {{ img(hero_image, hero_alt or title, { widths: [480, 720, 1080, 1360], sizes: "(min-width: 760px) 680px, 92vw", eager: true }) | safe }}
+  </figure>
+  {% endif %}
   <div class="prose">
     {% if answer %}<p class="answer">{{ answer }}</p>{% endif %}
     <div class="content">

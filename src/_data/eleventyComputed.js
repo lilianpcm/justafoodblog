@@ -28,6 +28,7 @@ export default {
     if (d.type === "home" && hasPlaceholder(d.site.tagline, d.site.description, d.site.brand_line, d.site.about_blurb, d.site.home)) return false;
     if (d.type === "home" && !d.catalog.conditions.some((c) => c.indexable)) return false; // home só vai ao Google com pelo menos 1 página de condição pronta
     if (d.gate === "products") return d.catalog.counts.indexableProducts >= d.site.min_products_for_catalog;
+    if (d.gate === "posts") return d.catalog.conditions.some((p) => p.indexable) || d.catalog.posts.some((p) => p.indexable);
     if (d.gate === "recipes") return d.catalog.counts.recipes >= d.site.min_recipes_for_hub;
     return true;
   }, false),
@@ -37,16 +38,12 @@ export default {
   crumbs: safe((d) => {
     const home = { name: "Home", url: "/" };
     const here = (name) => ({ name, url: d.page.url });
-    if (d.type === "condition") {
+    const blog = { name: "Blog", url: "/blog/" };
+    if (d.type === "condition" || d.type === "post") {
       const c = d.catalog.categories[d.category];
-      return [home, c.status === "live" ? { name: c.name, url: c.url } : null, here(d.title)].filter(Boolean);
+      return [home, blog, c && c.status !== "off" ? { name: c.name, url: c.url } : null, here(d.title)].filter(Boolean);
     }
-    if (d.type === "post") {
-      const cond = d.catalog.conditions.find((p) => p.slug === d.condition);
-      return [home, cond ? { name: cond.condition_name, url: cond.url } : null, here(d.title)].filter(Boolean);
-    }
-    if (d.type === "product") return [home, { name: "Printables", url: "/shop/" }, here(d.name)];
-    if (d.type === "category") return [home, here(d.catalog.categories[d.key].name)];
+    if (d.type === "category") return [home, blog, here(d.catalog.categories[d.key].name)];
     if (d.crumb) return [home, here(d.crumb)];
     return [];
   }, []),

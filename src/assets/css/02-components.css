@@ -163,3 +163,9 @@ a.pill{min-height:32px}
 .freebie__msg.is-error{color:#9b2c2c}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .signup .freebie__form{margin-inline:auto}
+
+/* Foto do post (hero) - 03/12/2026 */
+.post-hero{margin-block:var(--space-2) var(--space-3)}
+.post-hero img{width:100%;height:auto;border-radius:var(--radius-md)}
+.post-card__media{display:block;margin:calc(var(--space-3) * -1) calc(var(--space-3) * -1) 0;overflow:hidden;border-radius:var(--radius-md) var(--radius-md) 0 0}
+.post-card__media img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover}
