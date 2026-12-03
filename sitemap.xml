@@ -29,7 +29,13 @@
     <image:image><image:loc>https://www.justafoodblog.com/assets/img/chia_seeds-39b2a6-240.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://www.justafoodblog.com/</loc>
+  </url>
+  <url>
     <loc>https://www.justafoodblog.com/about/</loc>
+  </url>
+  <url>
+    <loc>https://www.justafoodblog.com/blog/</loc>
   </url>
   <url>
     <loc>https://www.justafoodblog.com/contact/</loc>
@@ -45,11 +51,5 @@
   </url>
   <url>
     <loc>https://www.justafoodblog.com/privacy/</loc>
-  </url>
-  <url>
-    <loc>https://www.justafoodblog.com/blog/</loc>
-  </url>
-  <url>
-    <loc>https://www.justafoodblog.com/</loc>
   </url>
 </urlset>
