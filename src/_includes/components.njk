@@ -70,7 +70,7 @@
 {% endmacro %}
 
 {# ---------- amostra EAT / LIMIT / AVOID (cores do food list) ---------- #}
-{% macro sample(s, total, conditionName) %}
+{% macro sample(s, total, conditionName, show=0, pdf=null) %}
 <section class="fl" aria-labelledby="fl-h">
   <h2 id="fl-h">Foods to eat, limit and avoid with {{ conditionName }}</h2>
   <div class="fl__cols">
@@ -78,12 +78,13 @@
     <div class="fl__col fl__col--{{ col[0] }}">
       <h3 class="fl__head"><span>{{ col[1] }}</span><small>{{ col[2] }}</small></h3>
       <ul>
-        {% for f in s[col[0]] %}<li>{% if f.image %}{{ img(f.image, "", { widths: [80, 160], sizes: "40px", cls: "fl__img" }) | safe }}{% endif %}<span>{{ f.name }}{% if f.portion %}<b> · {{ f.portion }}</b>{% endif %}</span></li>{% endfor %}
+        {% for f in s[col[0]] %}{% if not show or loop.index <= show %}<li>{% if f.image %}{{ img(f.image, "", { widths: [80, 160], sizes: "40px", cls: "fl__img" }) | safe }}{% endif %}<span>{{ f.name }}{% if f.portion %}<b> · {{ f.portion }}</b>{% endif %}</span></li>{% endif %}{% endfor %}
       </ul>
     </div>
     {% endfor %}
   </div>
-  {% if total %}<p class="fl__note">From our full {{ conditionName }} food list of {{ total }} foods.</p>{% endif %}
+  {% if show and pdf %}<p class="fl__note">A few foods from our full {{ conditionName }} food list of {{ total }} foods. <a href="#fpdf-h">Get more foods in the free printable</a>, illustrated, with a 7-day snack plan.</p>
+  {% elif total %}<p class="fl__note">From our full {{ conditionName }} food list of {{ total }} foods.</p>{% endif %}
 </section>
 {% endmacro %}
 
@@ -156,7 +157,7 @@
 
 {# ---------- 7 dias de LANCHES (decisao da Lilian, 23/11): semana completa de cafe/almoco/jantar ja foi vendida no formato
      tabela, entao a pagina mostra so os 2 lanches de cada dia. Refeicoes principais, receitas e fotos = produto. ---------- #}
-{% macro weekPlan(plan, conditionName, prod, photos, campaign, mealPlanText, note) %}
+{% macro weekPlan(plan, conditionName, prod, photos, campaign, mealPlanText, note, teaser=false) %}
 <section class="wp" aria-labelledby="wp-h">
   <h2 id="wp-h">7-day {{ conditionName }} snack plan</h2>
   <p>{{ note or "Two snacks a day for a full week, built only from foods on the eat list." }}</p>
@@ -164,7 +165,8 @@
   <table class="wp__table wp__table--snacks">
     <thead><tr><th scope="col">Day</th><th scope="col" class="wp--s">Morning snack</th><th scope="col" class="wp--s">Afternoon snack</th></tr></thead>
     <tbody>
-    {% for day in plan %}<tr><th scope="row">Day {{ loop.index }}</th><td data-label="Morning" class="wp-c--s">{{ day[0] }}</td><td data-label="Afternoon" class="wp-c--s">{{ day[1] }}</td></tr>{% endfor %}
+    {% for day in plan %}{% if not teaser or loop.first %}<tr><th scope="row">Day {{ loop.index }}</th><td data-label="Morning" class="wp-c--s">{{ day[0] }}</td><td data-label="Afternoon" class="wp-c--s">{{ day[1] }}</td></tr>{% endif %}{% endfor %}
+    {% if teaser %}<tr><th scope="row">Days 2 to {{ plan.length }}</th><td colspan="2" class="wp-c--s"><a href="#fpdf-h">In the free printable PDF</a></td></tr>{% endif %}
     </tbody>
   </table>
   </div>

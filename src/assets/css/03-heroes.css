@@ -60,3 +60,6 @@
 .fpdf__btns{display:flex;flex-wrap:wrap;gap:8px}
 @media (max-width:639px){.fpdf{flex-direction:column;align-items:flex-start}}
 .safety{border-left:4px solid #C63A33;background:#FBEDEB;padding:12px 14px;margin:0 0 var(--space-3);font-size:16px}
+/* Colunas iguais (Lilian, 03/12/2026): mesma largura, cabeçalho e linhas da mesma altura nas 3 colunas */
+@media (min-width:640px){.fl__cols{grid-template-columns:1fr 1fr 1fr}.fl__head{min-height:76px;display:flex;flex-direction:column;justify-content:center}.fl__col li{min-height:66px}}
+.fl__col li b{display:block}

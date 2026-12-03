@@ -13,37 +13,39 @@ og_image: "blog/diverticulitis-diet.jpg"
 answer: "During a diverticulitis flare-up, your doctor may suggest clear liquids for a few days, then low-fiber foods such as white rice, eggs, poultry, fish, canned fruit and well-cooked vegetables. Whole grains, beans, nuts, seeds and raw vegetables wait until symptoms settle. Once you recover, a high-fiber diet is the long-term goal."
 card_image: "foods/canned_peaches.png"
 sample_total: 180
+# No artigo aparecem só os 4 primeiros de cada coluna (colunas iguais); o PDF gratuito tem 12/6/6 + os 14 lanches (Lilian, 03/12/2026).
+sample_show: 4
 sample:
   eat:
     - { name: "Clear broth", image: "foods/clear_broth.png" }
+    - { name: "White rice", image: "foods/white_rice.png" }
+    - { name: "Canned peaches", image: "foods/canned_peaches.png" }
+    - { name: "Baked cod", image: "foods/baked_cod.png" }
     - { name: "Applesauce", image: "foods/applesauce.png" }
     - { name: "White bread", image: "foods/white_bread.png" }
     - { name: "Mashed potato", image: "foods/mashed_potato.png" }
     - { name: "Plain bagel", image: "foods/plain_bagel.png" }
-    - { name: "Canned peaches", image: "foods/canned_peaches.png" }
     - { name: "Ripe banana", image: "foods/ripe_banana.png" }
     - { name: "Cooked squash", image: "foods/squash.png" }
-    - { name: "White rice", image: "foods/white_rice.png" }
     - { name: "Turkey breast", image: "foods/turkey_breast.png" }
-    - { name: "Baked cod", image: "foods/baked_cod.png" }
     - { name: "Egg whites", image: "foods/egg_whites.png" }
   limit:
     - { name: "Prune juice", portion: "1/2 cup", image: "foods/prune_juice.png" }
-    - { name: "Black tea", portion: "1 cup", image: "foods/black_tea.png" }
     - { name: "Quinoa", portion: "1/3 cup", image: "foods/quinoa.png" }
     - { name: "Crackers", portion: "6 pieces", image: "foods/wheat_crackers.png" }
     - { name: "Blueberries", portion: "1/4 cup", image: "foods/blueberries.png" }
+    - { name: "Black tea", portion: "1 cup", image: "foods/black_tea.png" }
     - { name: "Soft peppers", portion: "1/4 cup", image: "foods/cooked_peppers.png" }
   avoid:
     - { name: "Bran cereal", image: "foods/bran_cereal.png" }
-    - { name: "Seeded crackers", image: "foods/seeded_crackers.png" }
     - { name: "Chickpeas", image: "foods/chickpeas.png" }
-    - { name: "Chia seeds", image: "foods/chia_seeds.png" }
     - { name: "Almonds", image: "foods/almonds.png" }
     - { name: "Raw cabbage", image: "foods/cabbage.png" }
+    - { name: "Seeded crackers", image: "foods/seeded_crackers.png" }
+    - { name: "Chia seeds", image: "foods/chia_seeds.png" }
 free_pdf:
   title: "Free printable: diverticulitis diet sheet (PDF)"
-  text: "A one-page diverticulitis diet sheet with the foods above, illustrated, and a 7-day snack plan for the low-fiber recovery stage. Print it for the fridge or take it to the store. A4 and US Letter, no email needed."
+  text: "A one-page diverticulitis diet sheet with 24 illustrated foods to eat, limit and avoid, and the full 7-day snack plan (14 snacks) for the low-fiber recovery stage. Print it for the fridge or take it to the store. A4 and US Letter, no email needed."
   a4: "/free/diverticulitis-diet-food-list-a4.pdf"
   letter: "/free/diverticulitis-diet-food-list-us-letter.pdf"
   image: "free/diverticulitis-diet-food-list-preview.png"
