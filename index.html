@@ -345,6 +345,37 @@ a.pill{min-height:32px}
 .see-list{margin-block:var(--space-3)}
 .listing{display:flex;flex-direction:column;gap:12px;height:100%}
 .listing .product-card__actions{margin-top:auto}
+.wp{margin-block:var(--space-4)}
+.wp__scroll{overflow-x:auto;margin-top:var(--space-2)}
+.wp__table{width:100%;min-width:640px;border-collapse:collapse;font-size:14.5px;line-height:1.35}
+.wp__table th,.wp__table td{border:1px solid #DDE2E7;padding:8px 10px;vertical-align:top;text-align:left}
+.wp__table thead th{color:#fff;font-weight:800;font-size:13px;letter-spacing:.04em;text-transform:uppercase;border-color:transparent}
+.wp__table thead th:first-child{background:var(--navy)}
+.wp--b{background:#D98C3F}.wp--s{background:#5F7FA0}.wp--l{background:#5E8B62}.wp--d{background:#A84E4E}
+.wp__table tbody th{white-space:nowrap;font-weight:800;color:var(--navy);background:#F4F6F8}
+.wp__table tbody tr:nth-child(even) td{background:#FAFBFC}
+.wp__more{display:flex;gap:16px;align-items:center;margin-top:14px;padding:14px;border:1px solid #E4E7EB;background:#F4F6F8}
+.wp__photos{display:flex;gap:6px;flex:none}
+.wp__photos img{width:72px;height:72px;object-fit:cover;background:#fff}
+.wp__more p{margin:0;font-size:15px}
+@media (max-width:639px){.wp__more{flex-direction:column;align-items:flex-start}}
+@media (max-width:639px){
+.wp__table{min-width:0}.wp__table thead{display:none}
+.wp__table,.wp__table tbody,.wp__table tr,.wp__table th,.wp__table td{display:block;width:100%}
+.wp__table tr{border:1px solid #DDE2E7;margin-bottom:12px}
+.wp__table tbody th{background:var(--navy);color:#fff;border:0}
+.wp__table td{border:0;border-top:1px solid #EEF1F4;display:grid;grid-template-columns:90px 1fr;gap:8px;background:#fff!important}
+.wp__table td::before{content:attr(data-label);font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.04em}
+.wp-c--b::before{color:#B86E26}.wp-c--s::before{color:#5F7FA0}.wp-c--l::before{color:#5E8B62}.wp-c--d::before{color:#A84E4E}
+}
+.wp__table--snacks{min-width:0}
+.fpdf{display:flex;gap:18px;align-items:center;border:2px solid var(--accent);background:color-mix(in srgb,var(--pill) 35%,#fff);padding:16px;margin-block:var(--space-4)}
+.fpdf__img{width:150px;height:auto;flex:none;box-shadow:0 1px 4px rgba(0,0,0,.18);background:#fff}
+.fpdf h2{margin:0 0 6px;font-size:22px}
+.fpdf p{margin:0 0 10px}
+.fpdf__btns{display:flex;flex-wrap:wrap;gap:8px}
+@media (max-width:639px){.fpdf{flex-direction:column;align-items:flex-start}}
+.safety{border-left:4px solid #C63A33;background:#FBEDEB;padding:12px 14px;margin:0 0 var(--space-3);font-size:16px}
 :root{--line:#E4E7EB}
 h1,h2,h3,h4{font-weight:800;letter-spacing:-.015em}
 h3,h4{font-weight:700}
@@ -435,7 +466,8 @@ h3,h4{font-weight:700}
 .author-card h2{margin:0 0 4px;font-size:22px}
 .author-card p{margin:0 0 8px}
 .author-mini{display:flex;gap:12px;align-items:center}.author-mini .byline__img{width:56px;height:56px}
-.author-mini .muted{font-size:14px;line-height:1.3}</style>
+.author-mini .muted{font-size:14px;line-height:1.3}
+.author-mini__name{font-weight:800;font-size:17px;color:var(--navy);line-height:1.25}</style>
 <script>document.documentElement.className="js"</script>
 <script src="/assets/js/site.459ff4a7.js" defer></script>
 <link rel="icon" href="/favicon.ico" sizes="32x32">
@@ -500,90 +532,24 @@ h3,h4{font-weight:700}
 
 
 
+
 <div class="wrap">
   <div class="home-cols" style="margin-top:var(--space-4)">
     <div class="home-main">
       <h1 class="home-h1">Foods to eat, limit and avoid — clear lists for special diets</h1>
       
-      
-      <article class="card hcard" data-category="reflux">
-        <a class="hcard__media" href="/barretts-esophagus-diet/" tabindex="-1" aria-hidden="true"><img src="/assets/img/barretts-esophagus-diet-977598-320.webp" srcset="/assets/img/barretts-esophagus-diet-977598-320.webp 320w, /assets/img/barretts-esophagus-diet-977598-480.webp 480w, /assets/img/barretts-esophagus-diet-977598-720.webp 720w" sizes="(min-width: 960px) 350px, (min-width: 640px) 45vw, 92vw" width="720" height="720" alt="" fetchpriority="high" decoding="async"></a>
-        <div class="hcard__body">
-          <p class="hcard__date"><time datetime="2026-11-21">November 21, 2026</time></p>
-          <a class="pill pill--label" href="/reflux-heartburn/" data-category="reflux">Reflux &amp; Heartburn</a>
-          <h2><a href="/barretts-esophagus-diet/">Foods to Eat and Avoid with Barrett&#39;s Esophagus</a></h2>
-        </div>
-      </article>
-      
-      
-      
-      <article class="card hcard" data-category="reflux">
-        <a class="hcard__media" href="/gerd-diet/" tabindex="-1" aria-hidden="true"><img src="/assets/img/gerd-diet-442a71-320.webp" srcset="/assets/img/gerd-diet-442a71-320.webp 320w, /assets/img/gerd-diet-442a71-480.webp 480w, /assets/img/gerd-diet-442a71-720.webp 720w" sizes="(min-width: 960px) 350px, (min-width: 640px) 45vw, 92vw" width="720" height="720" alt="" loading="lazy" decoding="async"></a>
-        <div class="hcard__body">
-          <p class="hcard__date"><time datetime="2026-11-21">November 21, 2026</time></p>
-          <a class="pill pill--label" href="/reflux-heartburn/" data-category="reflux">Reflux &amp; Heartburn</a>
-          <h2><a href="/gerd-diet/">Foods to Eat and Avoid with GERD</a></h2>
-        </div>
-      </article>
-      
-      <blockquote class="brandline">
-        
-        <p>Eat, limit, avoid — <span class="brandline__accent">made simple.</span></p>
-        <footer>— Just A Food Blog</footer>
-      </blockquote>
-      
-      
-      
-      <article class="card hcard" data-category="reflux">
-        <a class="hcard__media" href="/hiatal-hernia-diet/" tabindex="-1" aria-hidden="true"><img src="/assets/img/hiatal-hernia-diet-abaf61-320.webp" srcset="/assets/img/hiatal-hernia-diet-abaf61-320.webp 320w, /assets/img/hiatal-hernia-diet-abaf61-480.webp 480w, /assets/img/hiatal-hernia-diet-abaf61-720.webp 720w" sizes="(min-width: 960px) 350px, (min-width: 640px) 45vw, 92vw" width="720" height="720" alt="" loading="lazy" decoding="async"></a>
-        <div class="hcard__body">
-          <p class="hcard__date"><time datetime="2026-11-21">November 21, 2026</time></p>
-          <a class="pill pill--label" href="/reflux-heartburn/" data-category="reflux">Reflux &amp; Heartburn</a>
-          <h2><a href="/hiatal-hernia-diet/">Foods to Eat and Avoid with Hiatal Hernia</a></h2>
-        </div>
-      </article>
-      
-      
-      
-      <article class="card hcard" data-category="reflux">
-        <a class="hcard__media" href="/silent-reflux-diet/" tabindex="-1" aria-hidden="true"><img src="/assets/img/silent-reflux-diet-781ec0-320.webp" srcset="/assets/img/silent-reflux-diet-781ec0-320.webp 320w, /assets/img/silent-reflux-diet-781ec0-480.webp 480w, /assets/img/silent-reflux-diet-781ec0-720.webp 720w" sizes="(min-width: 960px) 350px, (min-width: 640px) 45vw, 92vw" width="720" height="720" alt="" loading="lazy" decoding="async"></a>
-        <div class="hcard__body">
-          <p class="hcard__date"><time datetime="2026-11-21">November 21, 2026</time></p>
-          <a class="pill pill--label" href="/reflux-heartburn/" data-category="reflux">Reflux &amp; Heartburn</a>
-          <h2><a href="/silent-reflux-diet/">Foods to Eat and Avoid with Silent Reflux (LPR)</a></h2>
-        </div>
-      </article>
-      
-      
 
-      
-      <section class="potw" data-category="reflux" aria-labelledby="potw-h">
-        <span class="pill">Printable of the week</span>
-        <h2 id="potw-h">[PRINTABLE OF THE WEEK NAME]</h2>
-        <div class="potw__row">
-          <img src="/assets/img/silent-reflux-printables-cover-dbc215-96.webp" srcset="/assets/img/silent-reflux-printables-cover-dbc215-96.webp 96w, /assets/img/silent-reflux-printables-cover-dbc215-192.webp 192w, /assets/img/silent-reflux-printables-cover-dbc215-320.webp 320w" sizes="96px" width="320" height="320" alt="[COVER ALT TEXT]" loading="lazy" decoding="async">
-          <p class="potw__text">Printable PDF · A4 + US Letter<br><span class="muted">The Shop Curator on Etsy</span></p>
-          <a class="btn" href="https://theshopcurator.etsy.com/?utm_source=justafoodblog&amp;utm_medium=blog&amp;utm_campaign=home&amp;utm_content=printable-of-the-week" rel="noopener" data-etsy="printable-of-the-week">Get it on Etsy <svg class="icon " aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M5 12h14" /> <path d="m12 5 7 7-7 7" /> </svg></a>
-        </div>
-      </section>
       
     </div>
 
     <aside class="home-side" aria-label="About and more">
       <section class="card side-block side-about" aria-labelledby="side-about-h">
         <h2 id="side-about-h">About</h2>
-        <div class="side-about__top author-mini"><img src="/assets/img/lilian-porto-0d3f44-96.webp" srcset="/assets/img/lilian-porto-0d3f44-96.webp 96w, /assets/img/lilian-porto-0d3f44-192.webp 192w" sizes="56px" width="192" height="192" alt="Lilian Porto" loading="lazy" decoding="async" class="byline__img"><span><span class="side-about__name">Just A Food Blog</span><br><span class="muted">by Lilian Porto, Pharmacist</span></span></div>
-        <p>Plain-English food lists for special diets: what to eat, what to limit and what to avoid, with the sources behind every page. Written by pharmacist Lilian Porto.</p>
+        <div class="side-about__top author-mini"><img src="/assets/img/lilian-porto-0d3f44-96.webp" srcset="/assets/img/lilian-porto-0d3f44-96.webp 96w, /assets/img/lilian-porto-0d3f44-192.webp 192w" sizes="56px" width="192" height="192" alt="Lilian Porto" loading="lazy" decoding="async" class="byline__img"><span class="author-mini__name">Lilian Porto, B.Pharm</span></div>
+        <p>Clear food lists for special diets: what to eat, what to limit and what to avoid, with the sources behind every page.</p>
         <p><a href="/editorial-policy/">How we make our food lists</a></p>
       </section>
 
-      
-      <section class="card side-block" aria-labelledby="side-cats-h">
-        <h2 id="side-cats-h">Browse by condition</h2>
-        <ul class="side-list">
-          <li data-category="reflux"><a href="/reflux-heartburn/">Reflux &amp; Heartburn <span class="pill">4</span></a></li>
-        </ul>
-      </section>
       
 
       <a class="side-free" href="/free-printables/">
@@ -600,26 +566,12 @@ h3,h4{font-weight:700}
         <h2 id="side-pop-h">Most popular</h2>
         <ol class="popular">
           
-          <li data-category="reflux"><a href="/gerd-diet/"><span class="num num--sm">01</span><span><span class="popular__title">Foods to Eat and Avoid with GERD</span><span class="popular__date">Updated November 21, 2026</span></span></a></li>
-          
-          <li data-category="reflux"><a href="/silent-reflux-diet/"><span class="num num--sm">02</span><span><span class="popular__title">Foods to Eat and Avoid with Silent Reflux (LPR)</span><span class="popular__date">Updated November 21, 2026</span></span></a></li>
-          
         </ol>
       </section>
       
     </aside>
   </div>
 
-  
-  <section aria-labelledby="groups-h">
-    <h2 id="groups-h" class="groups-h">Find your food list</h2>
-    <ul class="groups">
-      
-      
-      <li data-category="reflux"><a href="/reflux-heartburn/"><img src="/assets/img/reflux-d2af80-240.webp" srcset="/assets/img/reflux-d2af80-240.webp 240w, /assets/img/reflux-d2af80-480.webp 480w" sizes="(min-width: 1100px) 180px, 45vw" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Reflux &amp; Heartburn<small>Barrett&#39;s Esophagus, GERD, Hiatal Hernia, Silent Reflux (LPR)</small></span></a></li>
-      
-    </ul>
-  </section>
   
 
   <section class="signup" aria-labelledby="signup-h">

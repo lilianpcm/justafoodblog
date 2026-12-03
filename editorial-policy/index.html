@@ -345,6 +345,37 @@ a.pill{min-height:32px}
 .see-list{margin-block:var(--space-3)}
 .listing{display:flex;flex-direction:column;gap:12px;height:100%}
 .listing .product-card__actions{margin-top:auto}
+.wp{margin-block:var(--space-4)}
+.wp__scroll{overflow-x:auto;margin-top:var(--space-2)}
+.wp__table{width:100%;min-width:640px;border-collapse:collapse;font-size:14.5px;line-height:1.35}
+.wp__table th,.wp__table td{border:1px solid #DDE2E7;padding:8px 10px;vertical-align:top;text-align:left}
+.wp__table thead th{color:#fff;font-weight:800;font-size:13px;letter-spacing:.04em;text-transform:uppercase;border-color:transparent}
+.wp__table thead th:first-child{background:var(--navy)}
+.wp--b{background:#D98C3F}.wp--s{background:#5F7FA0}.wp--l{background:#5E8B62}.wp--d{background:#A84E4E}
+.wp__table tbody th{white-space:nowrap;font-weight:800;color:var(--navy);background:#F4F6F8}
+.wp__table tbody tr:nth-child(even) td{background:#FAFBFC}
+.wp__more{display:flex;gap:16px;align-items:center;margin-top:14px;padding:14px;border:1px solid #E4E7EB;background:#F4F6F8}
+.wp__photos{display:flex;gap:6px;flex:none}
+.wp__photos img{width:72px;height:72px;object-fit:cover;background:#fff}
+.wp__more p{margin:0;font-size:15px}
+@media (max-width:639px){.wp__more{flex-direction:column;align-items:flex-start}}
+@media (max-width:639px){
+.wp__table{min-width:0}.wp__table thead{display:none}
+.wp__table,.wp__table tbody,.wp__table tr,.wp__table th,.wp__table td{display:block;width:100%}
+.wp__table tr{border:1px solid #DDE2E7;margin-bottom:12px}
+.wp__table tbody th{background:var(--navy);color:#fff;border:0}
+.wp__table td{border:0;border-top:1px solid #EEF1F4;display:grid;grid-template-columns:90px 1fr;gap:8px;background:#fff!important}
+.wp__table td::before{content:attr(data-label);font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.04em}
+.wp-c--b::before{color:#B86E26}.wp-c--s::before{color:#5F7FA0}.wp-c--l::before{color:#5E8B62}.wp-c--d::before{color:#A84E4E}
+}
+.wp__table--snacks{min-width:0}
+.fpdf{display:flex;gap:18px;align-items:center;border:2px solid var(--accent);background:color-mix(in srgb,var(--pill) 35%,#fff);padding:16px;margin-block:var(--space-4)}
+.fpdf__img{width:150px;height:auto;flex:none;box-shadow:0 1px 4px rgba(0,0,0,.18);background:#fff}
+.fpdf h2{margin:0 0 6px;font-size:22px}
+.fpdf p{margin:0 0 10px}
+.fpdf__btns{display:flex;flex-wrap:wrap;gap:8px}
+@media (max-width:639px){.fpdf{flex-direction:column;align-items:flex-start}}
+.safety{border-left:4px solid #C63A33;background:#FBEDEB;padding:12px 14px;margin:0 0 var(--space-3);font-size:16px}
 :root{--line:#E4E7EB}
 h1,h2,h3,h4{font-weight:800;letter-spacing:-.015em}
 h3,h4{font-weight:700}
@@ -435,7 +466,8 @@ h3,h4{font-weight:700}
 .author-card h2{margin:0 0 4px;font-size:22px}
 .author-card p{margin:0 0 8px}
 .author-mini{display:flex;gap:12px;align-items:center}.author-mini .byline__img{width:56px;height:56px}
-.author-mini .muted{font-size:14px;line-height:1.3}</style>
+.author-mini .muted{font-size:14px;line-height:1.3}
+.author-mini__name{font-weight:800;font-size:17px;color:var(--navy);line-height:1.25}</style>
 <script>document.documentElement.className="js"</script>
 <script src="/assets/js/site.459ff4a7.js" defer></script>
 <link rel="icon" href="/favicon.ico" sizes="32x32">
@@ -505,7 +537,7 @@ h3,h4{font-weight:700}
 <article class="prose">
   <header class="page-head"><h1>Editorial policy and sources</h1></header>
   <div class="content">
-<p>Every food list on Just A Food Blog is built from published dietary guidance, written by pharmacist Lilian Porto and checked before it goes live. This page explains how.</p>
+<p>Every food list on Just A Food Blog is built from published dietary guidance, written by Lilian Porto, B.Pharm, and checked before it goes live. This page explains how.</p>
 <h2>Where the information comes from</h2>
 <p>We rely on government health institutes, national health services, academic medical centers and medical societies, such as the National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK), the National Institutes of Health (NIH), the NHS, the Mayo Clinic and the professional society for each condition. Every page lists the sources it used, so you can read them yourself.</p>
 <h2>How a food list is made</h2>
@@ -514,7 +546,7 @@ h3,h4{font-weight:700}
 <li>Each food is placed in one of three groups: <strong>eat</strong>, <strong>limit</strong> (with a portion) or <strong>avoid</strong>.</li>
 <li>When sources disagree or the evidence is weak, we choose the more cautious option.</li>
 <li>We use AI tools to help research and draft. Every list and every page is then cross-checked against the listed sources in a separate, independent review.</li>
-<li>Pages are written and reviewed by <a href="/about/#lilian-porto">Lilian Porto</a>, a pharmacist (B.Pharm), before they are published.</li>
+<li>Pages are written and reviewed by <a href="/about/#lilian-porto">Lilian Porto, B.Pharm</a>, before they are published.</li>
 </ol>
 <h2>What we don't do</h2>
 <ul>
