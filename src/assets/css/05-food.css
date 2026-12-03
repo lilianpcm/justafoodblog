@@ -41,7 +41,7 @@
 .site-footer{background:var(--brand)}
 .site-footer .site-footer__name{color:#fff}
 .btn--navy{background:var(--brand);border-color:var(--brand)}
-.pill--plain{background:var(--brand)}
+.pill--plain{background:var(--brand);color:#fff}
 .num--sm{background:var(--brand);color:#fff}
 .social a,.social span{color:var(--brand)}
 /* Autora (Lilian Porto, 23/11): foto redonda é exceção de retrato */
