@@ -1,0 +1,33 @@
+# Publica o site todo dia (Lilian, 03/12/2026): posts com data futura entram no dia da data.
+# Gera o site a partir do ramo main e substitui o ramo deploy (a Hostinger puxa o deploy).
+name: Publicar posts do dia
+on:
+  schedule:
+    - cron: "17 9 * * *"   # 06:17 em Fortaleza
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci || npm install
+      - run: npx @11ty/eleventy --quiet
+      - name: Atualizar o ramo deploy (commit novo por cima, sem force)
+        run: |
+          git config --global user.name "Lilian (via GitHub Actions)"
+          git config --global user.email "lilianpcm@users.noreply.github.com"
+          git clone -q --depth 1 -b deploy "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" /tmp/deploy
+          cd /tmp/deploy
+          git rm -rq --ignore-unmatch .
+          cp -a "$GITHUB_WORKSPACE/_site/." .
+          git add -A
+          if git diff --cached --quiet; then echo "Nada novo hoje."; exit 0; fi
+          git commit -qm "Deploy automatico $(date -u +%Y-%m-%d)"
+          git push -q origin deploy
