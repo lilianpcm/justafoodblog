@@ -74,7 +74,7 @@
 <section class="fl" aria-labelledby="fl-h">
   <h2 id="fl-h">Foods to eat, limit and avoid with {{ conditionName }}</h2>
   <div class="fl__cols">
-    {% for col in [["eat", "Eat", "Good everyday choices"], ["limit", "Limit", "Fine in the portion shown"], ["avoid", "Avoid", "Most likely to cause trouble"]] %}
+    {% for col in [["eat", "Eat", "Good everyday choices"], ["limit", "Limit", s.limit_note or "Fine in the portion shown"], ["avoid", "Avoid", "Most likely to cause trouble"]] %}
     <div class="fl__col fl__col--{{ col[0] }}">
       <h3 class="fl__head"><span>{{ col[1] }}</span><small>{{ col[2] }}</small></h3>
       <ul>

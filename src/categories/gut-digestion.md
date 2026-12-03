@@ -7,7 +7,7 @@ guide_ready: false
 title: "Gut & Digestion: Foods to Eat and Avoid"
 seo_title: "Gut & Digestion Diets: Foods to Eat and Avoid"
 description: "Food guides for digestive conditions such as diverticulitis: what to eat, limit and avoid, with free printable PDFs and sources from health institutions."
-intro: "Food guides for digestive conditions, starting with diverticulitis: what to eat, what to limit and what to avoid, with a free printable for each."
+intro: "Food guides for digestive conditions such as diverticulitis, IBS, gastroparesis and the bland diet, each with a free printable food list."
 faq:
   - q: "[QUESTION 1 — a real question people search]"
     a: "[ANSWER 1 — direct answer in 1-3 sentences]"

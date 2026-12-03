@@ -99,7 +99,7 @@ sources:
 
 ## The three stages of a diverticulitis diet
 
-A diverticulitis diet is not one fixed menu. What you eat changes with how you feel: Mayo Clinic explains that it depends on whether you are in a flare-up, recovering, or eating to help prevent another one.
+A diverticulitis diet is not one fixed menu. What you eat changes with how you feel: Mayo Clinic explains that it depends on whether you are in a flare-up, recovering, or eating to help prevent another one. If you are looking for a free printable diverticulitis diet PDF, you will find one on this page, with the foods sorted for each stage.
 
 1. **Clear liquids, for a few days.** For mild symptoms treated at home, your doctor may suggest clear foods and liquids only: broth, pulp-free juice, gelatin, ice pops without fruit bits. The AGA's 2021 clinical update for doctors advises clear liquids during an uncomplicated attack for comfort. Cleveland Clinic notes that milder flare-ups may start directly with low-fiber foods. A clear liquid diet is short term: Mayo Clinic advises against staying on it for more than a few days unless your doctor says so, because it does not give your body enough calories, protein and other nutrients.
 2. **Low-fiber foods as you recover.** As you start feeling better, you slowly add low-fiber foods. This is the stage our food list covers. Mayo Clinic suggests about 1 to 2 ounces of protein at each meal, with another low-fiber food, and plenty of water. With mild diverticulitis, many people feel better within 2 to 3 days. If you don't, call your doctor.
