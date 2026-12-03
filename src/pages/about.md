@@ -3,7 +3,7 @@ permalink: /about/
 layout: layouts/page.njk
 crumb: "About"
 title: "About Just A Food Blog"
-description: "Just A Food Blog shares clear food lists for special diets, written by pharmacist Lilian Porto and checked against health institutions."
+description: "Just A Food Blog shares clear food lists for special diets, written by Lilian Porto, B.Pharm, and checked against health institutions."
 ---
 Just A Food Blog publishes clear food lists for special diets. For each condition, you get a direct answer, a sample of foods to eat, limit and avoid, the reasons behind each food group, and the sources we checked.
 

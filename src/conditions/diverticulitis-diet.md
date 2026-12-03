@@ -1,4 +1,5 @@
 ---
+draft: true
 # Página de condição. Amostra = alimentos da SELEÇÃO do pipeline que existem no food list à venda (flare-up, 24/11).
 title: "Diverticulitis Diet During a Flare-Up: Foods to Eat and Avoid"
 seo_title: "Diverticulitis Diet: Flare-Up Food List + Free Printable PDF"
