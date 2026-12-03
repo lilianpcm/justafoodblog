@@ -3,7 +3,7 @@ permalink: /
 layout: layouts/base.njk
 type: home
 schema: home
-seo_title: "Foods to Eat, Limit and Avoid for Special Diets | Just A Food Blog"
+seo_title: "Food Guides, Meal Plans and Recipes You Can Print | Just A Food Blog"
 ---
 {% import "components.njk" as c %}
 {# ---------------------------------------------------------------------------
@@ -20,7 +20,7 @@ seo_title: "Foods to Eat, Limit and Avoid for Special Diets | Just A Food Blog"
 <div class="wrap">
   <div class="home-cols" style="margin-top:var(--space-4)">
     <div class="home-main">
-      <h1 class="home-h1">Foods to eat, limit and avoid — clear lists for special diets</h1>
+      <h1 class="home-h1">Food guides, meal plans and recipes you can print</h1>
       {% for p in catalog.conditions %}{% if loop.index <= 6 %}
       {% set cat = catalog.categories[p.category] %}
       <article class="card hcard" data-category="{{ p.category }}">
@@ -94,7 +94,7 @@ seo_title: "Foods to Eat, Limit and Avoid for Special Diets | Just A Food Blog"
 
   {% if activeCats.length %}
   <section aria-labelledby="groups-h">
-    <h2 id="groups-h" class="groups-h">Find your food list</h2>
+    <h2 id="groups-h" class="groups-h">Browse by condition</h2>
     <ul class="groups">
       {% for cat in activeCats %}
       {% set names = [] %}{% for p in catalog.conditions %}{% if p.category == cat.key and names.length < 4 %}{% set _ = names.push(p.condition_name) %}{% endif %}{% endfor %}

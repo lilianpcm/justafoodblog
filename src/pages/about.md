@@ -3,9 +3,16 @@ permalink: /about/
 layout: layouts/page.njk
 crumb: "About"
 title: "About Just A Food Blog"
-description: "Just A Food Blog shares clear food lists for special diets, written by Lilian Porto, B.Pharm, and checked against health institutions."
+description: "Food guides, weekly menus, recipes and printables by Lilian Porto, B.Pharm, built on guidance from health institutions."
 ---
-Just A Food Blog publishes clear food lists for special diets. For each condition, you get a direct answer, a sample of foods to eat, limit and avoid, the reasons behind each food group, and the sources we checked.
+Just A Food Blog helps you put your doctor's diet advice into practice: what goes in the cart, what to cook this week, and which swaps keep your favorite meals on the table.
+
+On the site you will find:
+
+- **Guides by condition**, with a direct answer at the top, the reasons behind each food choice and a free printable to take home.
+- **Weekly menus and recipes** built only from foods that fit the plan.
+- **Food lists by nutrient**, for when the question is "where do I get more fiber, iron or B12?"
+- **Free printables**, like our 7-day food and symptom diary with a grocery list.
 
 ## A new site on a familiar name
 
@@ -18,15 +25,15 @@ This domain once hosted a different recipe blog. Just A Food Blog is a new proje
 <div>
 <h2>{{ site.author_profile.name }}, {{ site.author_profile.title }}</h2>
 <p>{{ site.author_profile.bio }}</p>
-<p>Just A Food Blog is part of <a href="{{ site.shop_url }}">The Shop Curator</a>, a shop that creates printable food lists, food charts, grocery lists and meal plans for special diets.</p>
+<p>Just A Food Blog is part of <a href="{{ site.shop_url }}">The Shop Curator</a>, where each condition has its own printable kit: a food list, an illustrated food chart, a grocery list, a 7-day meal plan with step-by-step recipes and food swaps.</p>
 </div>
 </div>
 
 ## What we do (and don't do)
 
-- **We sort foods into eat, limit and avoid**, with a portion for every food in the limit column.
+- **We keep it practical.** Our lists sort foods into eat, limit and avoid, with a portion for every limit food, and our menus only use foods from the list.
 - **We show our sources.** Every page lists the health institutions it relies on, so you can check them yourself.
-- **We keep the guides free.** The complete food list, food chart, grocery list and meal plan with recipes are available as printables on Etsy.
+- **We keep the guides free.** The complete printable kits are available in our Etsy shop.
 - **We don't give medical advice.** Diets vary from person to person. Your doctor or a registered dietitian can tell you what fits your own case.
 
 Read how we build and check every page in our [editorial policy](/editorial-policy/). Questions or suggestions? Write to {{ site.contact_email }}.

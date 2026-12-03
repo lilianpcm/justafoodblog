@@ -55,3 +55,6 @@
 .author-mini{display:flex;gap:12px;align-items:center}.author-mini .byline__img{width:56px;height:56px}
 .author-mini .muted{font-size:14px;line-height:1.3}
 .author-mini__name{font-weight:800;font-size:17px;color:var(--navy);line-height:1.25}
+/* Texto branco em todo botao de fundo escuro (Lilian, 03/12: botoes vermelhos com texto azul). Vale dentro do texto (.prose) tambem. */
+.btn:not(.btn--light),a.btn:not(.btn--light),.prose a.btn:not(.btn--light),.content a.btn:not(.btn--light),a.btn:not(.btn--light):visited{color:#fff!important}
+.btn .icon{color:inherit}

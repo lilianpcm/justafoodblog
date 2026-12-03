@@ -62,7 +62,7 @@
     <span class="pill">Printable PDF · A4 + US Letter</span>
     <h2 class="cta__name">{{ heading or p.name }}</h2>
     <ul class="cta__ticks">{% for t in p.includes %}<li>{{ icon("check") | safe }} <span>{{ t }}</span></li>{% endfor %}</ul>
-    <a class="btn" href="{{ etsy(p.etsy_url, campaign, position) }}" rel="noopener" data-etsy="{{ position }}">Get the full list on Etsy {{ icon("arrow-right") | safe }}</a>
+    <a class="btn" href="{{ etsy(p.etsy_url, campaign, position) }}" rel="noopener" data-etsy="{{ position }}">Get the full set on Etsy {{ icon("arrow-right") | safe }}</a>
     {% if p.listings.length > 1 %}<p class="cta__more"><a href="{{ p.url }}">See all {{ p.condition_name }} printables</a></p>{% endif %}
     {{ byShop() }}
   </div>
@@ -146,7 +146,7 @@
 {% macro hero(cat) %}
 <div class="gh" data-category="{{ cat.key }}">
   <div class="gh__text">
-    <span class="pill pill--label">Food lists by condition</span>
+    <span class="pill pill--label">Guides by condition</span>
     <p class="gh__title">{{ cat.name }}</p>
   </div>
   {% if cat.image %}{{ img(cat.image, "", { widths: [240, 480], sizes: "200px", eager: true, cls: "gh__img" }) | safe }}{% endif %}
