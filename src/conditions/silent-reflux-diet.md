@@ -38,61 +38,47 @@ sample_show: 4
 sample:
   eat:
     - { name: "Banana", image: "foods/banana.png" }
-    - { name: "Skinless chicken", image: "foods/skinless_chicken.png" }
     - { name: "Shrimp", image: "foods/shrimp.png" }
-    - { name: "Baked potato", image: "foods/baked_potato.png" }
-    - { name: "Cantaloupe", image: "foods/cantaloupe.png" }
+    - { name: "Quinoa", image: "foods/quinoa.png" }
+    - { name: "Steamed broccoli", image: "foods/steamed_broccoli.png" }
     - { name: "Watermelon", image: "foods/watermelon.png" }
     - { name: "Egg whites", image: "foods/egg_whites.png" }
-    - { name: "Cod", image: "foods/cod.png" }
-    - { name: "Lentils", image: "foods/lentils.png" }
     - { name: "Halibut", image: "foods/halibut.png" }
     - { name: "Brown rice", image: "foods/brown_rice.png" }
-    - { name: "Whole wheat bread", image: "foods/whole_wheat_bread.png" }
-    - { name: "Quinoa", image: "foods/quinoa.png" }
-    - { name: "Rice cakes", image: "foods/rice_cakes.png" }
     - { name: "Barley", image: "foods/barley.png" }
-    - { name: "Still water", image: "foods/still_water.png" }
     - { name: "Butternut squash", image: "foods/butternut_squash.png" }
-    - { name: "Peeled cucumber", image: "foods/peeled_cucumber.png" }
-    - { name: "Steamed broccoli", image: "foods/steamed_broccoli.png" }
-    - { name: "Pumpkin", image: "foods/pumpkin.png" }
     - { name: "Romaine lettuce", image: "foods/romaine_lettuce.png" }
-    - { name: "Cauliflower", image: "foods/cauliflower.png" }
     - { name: "Cabbage", image: "foods/cabbage.png" }
-    - { name: "Swiss chard", image: "foods/swiss_chard.png" }
   limit:
     - { name: "Decaf coffee", portion: "1 cup", image: "foods/decaf_coffee.png" }
-    - { name: "Light mayonnaise", portion: "1 tbsp", image: "foods/light_mayonnaise.png" }
-    - { name: "Avocado", portion: "2 tbsp", image: "foods/avocado.png" }
-    - { name: "Applesauce", portion: "1/2 cup", image: "foods/applesauce.png" }
-    - { name: "Kefir", portion: "1 cup", image: "foods/kefir_plain.png" }
     - { name: "Ranch dressing", portion: "1 tbsp", image: "foods/ranch_dressing.png" }
     - { name: "Butter", portion: "1 tsp", image: "foods/butter.png" }
-    - { name: "Cream cheese", portion: "1 tbsp", image: "foods/cream_cheese.png" }
-    - { name: "Olive oil", portion: "1 tsp", image: "foods/olive_oil.png" }
+    - { name: "Avocado", portion: "2 tbsp", image: "foods/avocado.png" }
     - { name: "Raspberries", portion: "1 cup", image: "foods/raspberries.png" }
     - { name: "Grapes", portion: "17 small", image: "foods/grapes.png" }
-    - { name: "Apricots", portion: "4 small", image: "foods/apricots.png" }
   avoid:
     - { name: "Coffee", image: "foods/coffee.png" }
-    - { name: "Beer", image: "foods/beer.png" }
-    - { name: "Orange", image: "foods/orange.png" }
-    - { name: "Raw onion", image: "foods/raw_onion.png" }
-    - { name: "Orange juice", image: "foods/orange_juice.png" }
     - { name: "Cola", image: "foods/cola.png" }
     - { name: "Spirits", image: "foods/spirits.png" }
-    - { name: "Frozen pizza", image: "foods/frozen_pizza.png" }
-    - { name: "Tomato", image: "foods/tomato.png" }
+    - { name: "Orange", image: "foods/orange.png" }
     - { name: "Hot peppers", image: "foods/hot_peppers.png" }
     - { name: "Dark chocolate", image: "foods/dark_chocolate.png" }
-    - { name: "French fries", image: "foods/french_fries.png" }
 free_pdf:
   title: "Free printable: Silent Reflux (LPR) diet sheet (PDF)"
-  text: "A one-page Silent Reflux (LPR) diet sheet with 48 illustrated foods to eat, limit and avoid. Print it for the fridge or take it to the store. A4 and US Letter, no email needed."
+  text: "A one-page Silent Reflux (LPR) diet sheet with 24 illustrated foods to eat, limit and avoid, and the full 7-day snack plan (14 snacks). Print it for the fridge or take it to the store. A4 and US Letter, no email needed."
   a4: "/free/silent-reflux-diet-food-list-a4.pdf"
   letter: "/free/silent-reflux-diet-food-list-us-letter.pdf"
   image: "free/silent-reflux-diet-food-list-preview.png"
+snack_plan:
+  - ["Cantaloupe Cubes", "Whole Wheat Toast with Part-Skim Ricotta"]
+  - ["Sweet Apple Slices", "Cottage Cheese with Ripe Pear"]
+  - ["Honeydew Slices", "Banana with Almond Butter"]
+  - ["Peeled Cucumber Slices", "Cantaloupe with Cottage Cheese"]
+  - ["Raspberries", "Honeydew Cubes"]
+  - ["Banana Slices", "Almonds with Sweet Apple Slices"]
+  - ["Ripe Pear Slices", "Cantaloupe and Honeydew Cubes"]
+snack_photos: ["meals/silent-reflux-diet/08.jpg", "meals/silent-reflux-diet/09.jpg", "meals/silent-reflux-diet/11.jpg"]
+meal_plan_text: ", with recipes and a grocery list"
 product: "silent-reflux-diet-printables"
 ---
 
