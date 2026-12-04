@@ -1,6 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://www.justafoodblog.com/</loc>
+  </url>
+  <url>
+    <loc>https://www.justafoodblog.com/about/</loc>
+  </url>
+  <url>
+    <loc>https://www.justafoodblog.com/blog/</loc>
+  </url>
+  <url>
+    <loc>https://www.justafoodblog.com/blog/blood-sugar-heart/diabetes-diet/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/diabetes-diet-cd6690-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/strawberries-3f1627-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/salmon-7df9c6-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/avocado-942614-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/quinoa-c98a30-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/blackberries-5f3779-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/cherries-dd4684-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/eggs-5ba33a-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/almonds-ddffb4-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/chia_seeds-39b2a6-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/oats-918593-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/cooked_cauliflower-1c42e0-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/brussels_sprouts-ab424a-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/honey-c2031b-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/smoothies-96d92b-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/canned_fruit-07267b-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/white_rice-38b38a-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/flour_tortillas-d4eef4-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/fried_rice-a9be57-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/regular_soda-d913fa-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/fruit_punch-d3fc3f-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/toaster_pastries-685677-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/donuts-9b67d9-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/ice_cream-b1db62-240.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.justafoodblog.com/blog/gut-digestion/diverticulitis-diet/</loc>
     <lastmod>2026-12-03</lastmod>
     <image:image><image:loc>https://www.justafoodblog.com/assets/img/canned_peaches-da816c-240.webp</image:loc></image:image>
@@ -29,13 +66,91 @@
     <image:image><image:loc>https://www.justafoodblog.com/assets/img/chia_seeds-39b2a6-240.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.justafoodblog.com/</loc>
+    <loc>https://www.justafoodblog.com/blog/gut-digestion/ibs-diet/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/ibs-diet-a0725f-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/lactose_free_milk-ef9ba0-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/kiwi-6773fa-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/oats-918593-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/carrots-5d1685-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/peanut_butter-e35e30-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/mozzarella-40a82a-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/blueberries-e64ec3-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/cantaloupe-4d6632-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/brown_rice-2251d8-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/rice_cakes-9a1ae0-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/red_bell_pepper-3ad203-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/romaine_lettuce-b8caae-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/green_peas-c44247-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/pomegranate-131e86-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/avocado-942614-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/sour_cream-de67b7-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/sweet_potato-024d14-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/coffee-6fe7f4-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/garlic_powder-08624f-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/sugar_free_gum-278380-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/honey-c2031b-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/garlic_bread-837d4d-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/garlic-572298-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/apple-36bb02-240.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.justafoodblog.com/about/</loc>
+    <loc>https://www.justafoodblog.com/blog/liver-gallbladder/fatty-liver-diet/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/fatty-liver-diet-5cc8b8-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/salmon-7df9c6-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/turkey_breast-a909a2-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/pistachios-6705d8-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/blueberries-e64ec3-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/mackerel-bb6b1c-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/white_beans-2c9527-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/eggs-5ba33a-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/walnuts-8b7d7a-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/oats-918593-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/quinoa-c98a30-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/blackberries-5f3779-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/spinach-f544d7-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/100_fruit_juice-2324be-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/butter-1af8e9-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/cream_cheese-3775a0-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/maple_syrup-ac7e82-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/white_bread-a03583-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/white_pasta-bff685-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/regular_soda-d913fa-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/fruit_punch-d3fc3f-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/donuts-9b67d9-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/bacon-eec9dd-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/sausage-3abe93-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/cinnamon_roll-8f5e9f-240.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.justafoodblog.com/blog/</loc>
+    <loc>https://www.justafoodblog.com/blog/reflux-heartburn/silent-reflux-diet/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/silent-reflux-diet-d41b0b-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/banana-c61f3d-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/shrimp-2b06f4-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/quinoa-c98a30-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/steamed_broccoli-993dcf-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/watermelon-7cfa11-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/egg_whites-e41728-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/halibut-049d8f-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/brown_rice-2251d8-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/barley-edcf09-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/butternut_squash-63ac58-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/romaine_lettuce-b8caae-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/cabbage-af7522-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/decaf_coffee-86ef0b-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/ranch_dressing-424b45-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/butter-1af8e9-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/avocado-942614-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/raspberries-aae4b0-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/grapes-34530d-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/coffee-6fe7f4-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/cola-014788-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/spirits-3c58c5-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/orange-10dbce-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/hot_peppers-c252ce-240.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.justafoodblog.com/assets/img/dark_chocolate-9e1d3a-240.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.justafoodblog.com/contact/</loc>
