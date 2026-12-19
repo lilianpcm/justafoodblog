@@ -21,7 +21,7 @@ seo_title: "Food Guides, Meal Plans and Recipes You Can Print | Just A Food Blog
   <div class="home-cols" style="margin-top:var(--space-4)">
     <div class="home-main">
       <h1 class="home-h1">Food guides, meal plans and recipes you can print</h1>
-      {% for p in catalog.conditions %}{% if loop.index <= 6 %}
+      {% for p in catalog.latest %}{% if loop.index <= 6 %}
       {% set cat = catalog.categories[p.category] %}
       <article class="card hcard" data-category="{{ p.category }}">
         <a class="hcard__media{% if p.hero_image %} hcard__media--photo{% endif %}" href="{{ p.url }}" tabindex="-1" aria-hidden="true">{{ img(p.hero_image or p.card_image, "", { widths: [320, 480, 720], sizes: "(min-width: 960px) 350px, (min-width: 640px) 45vw, 92vw", eager: loop.first }) | safe }}</a>

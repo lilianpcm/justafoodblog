@@ -25,8 +25,7 @@ description: "Food guides by health condition, with eat, limit and avoid lists, 
   {% endif %}
   <h2>Latest posts</h2>
   {% set all = [] %}
-  {% for p in catalog.conditions %}{% if not p.placeholder %}{% set _ = all.push(p) %}{% endif %}{% endfor %}
-  {% for p in catalog.posts %}{% if not p.placeholder %}{% set _ = all.push(p) %}{% endif %}{% endfor %}
+  {% for p in catalog.latest %}{% if not p.placeholder %}{% set _ = all.push(p) %}{% endif %}{% endfor %}
   {% if all.length %}
   <ul class="grid grid--3" style="margin-top:var(--space-3)">
     {% for p in all %}<li>{{ c.postCard(p) }}</li>{% endfor %}

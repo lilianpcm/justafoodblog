@@ -14,8 +14,7 @@ layout: layouts/base.njk
   <section class="wrap section" aria-labelledby="lists-h">
     <h2 id="lists-h">Posts in this group</h2>
     <ul class="grid grid--3" style="margin-top:var(--space-3)">
-      {% for p in catalog.conditions %}{% if p.category == key %}<li>{{ c.postCard(p) }}</li>{% endif %}{% endfor %}
-      {% for p in catalog.posts %}{% if p.category == key %}<li>{{ c.postCard(p) }}</li>{% endif %}{% endfor %}
+      {% for p in catalog.latest %}{% if p.category == key %}<li>{{ c.postCard(p) }}</li>{% endif %}{% endfor %}
     </ul>
   </section>
 
