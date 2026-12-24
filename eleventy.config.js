@@ -50,6 +50,7 @@ export default async function (eleventyConfig) {
 
   eleventyConfig.addPassthroughCopy({ "src/assets/fonts": "assets/fonts", "src/assets/brand": "assets/brand", "src/api": "api", "src/free": "free", "src/assets/pins": "assets/pins" });  // 14/12: imagens dos pins do Pinterest
   eleventyConfig.addPassthroughCopy({ "src/assets/brand/favicon.ico": "favicon.ico" });
+  eleventyConfig.addPassthroughCopy({ "src/system/b4e2283bffc0f3369cb0977d97b3de31.txt": "b4e2283bffc0f3369cb0977d97b3de31.txt" });  // 24/12: chave IndexNow (Bing)
   eleventyConfig.addWatchTarget("src/assets/css/");
   eleventyConfig.addWatchTarget("src/assets/js/");
 

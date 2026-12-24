@@ -3,7 +3,7 @@ permalink: /about/
 layout: layouts/page.njk
 crumb: "About"
 title: "About Just A Food Blog"
-description: "Food guides, weekly menus, recipes and printables by Lilian Porto, B.Pharm, built on guidance from health institutions."
+description: "Food guides, weekly menus, recipes and printables by Lilian Porto, B.Pharm, built on guidance from health institutions, with the sources listed on every page."
 ---
 Just A Food Blog helps you put your doctor's diet advice into practice: what goes in the cart, what to cook this week, and which swaps keep your favorite meals on the table.
 
