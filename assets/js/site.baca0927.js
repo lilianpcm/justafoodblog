@@ -39,19 +39,51 @@
   if (err && forms[0]) show(forms[0], err[1], false);
 
   // ----- aviso de cookies (Google Analytics só grava cookie depois do "Accept") -----
+  // 27/12: tags de anuncio (Google Ads, Pinterest, Microsoft/Bing). So existem se houver ID em site.json > ads; so carregam depois do Accept.
+  var ADS = window.SITE_ADS || null, adsLoaded = false;
+  function loadAds() {
+    if (!ADS || adsLoaded) return;
+    adsLoaded = true;
+    function js(src) { var el = document.createElement("script"); el.async = true; el.src = src; document.head.appendChild(el); return el; }
+    if (ADS.google_ads && window.gtag) { js("https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(ADS.google_ads)); window.gtag("config", ADS.google_ads); }
+    if (ADS.pinterest_tag) {
+      if (!window.pintrk) { window.pintrk = function () { window.pintrk.queue.push(Array.prototype.slice.call(arguments)); }; window.pintrk.queue = []; window.pintrk.version = "3.0"; js("https://s.pinimg.com/ct/core.js"); }
+      window.pintrk("load", ADS.pinterest_tag); window.pintrk("page");
+    }
+    if (ADS.bing_uet) {
+      window.uetq = window.uetq || [];
+      window.uetq.push("consent", "default", { ad_storage: "granted" });
+      js("https://bat.bing.com/bat.js").onload = function () { if (!window.UET) return; var o = { ti: ADS.bing_uet, enableAutoSpaTracking: true }; o.q = window.uetq; window.uetq = new window.UET(o); window.uetq.push("pageLoad"); };
+    }
+  }
   var box = document.getElementById("consent");
   if (box) {
     var saved = null;
     try { saved = localStorage.getItem("jafb-consent"); } catch (e) {}
-    if (!saved) box.hidden = false;
+    var savedAds = null;
+    if (ADS) { try { savedAds = localStorage.getItem(ADS.key); } catch (e) {} }
+    if (!saved || (ADS && !savedAds)) box.hidden = false;   // 27/12: com anuncio ligado, pergunta de novo a quem respondeu antes
     box.addEventListener("click", function (ev) {
       var choice = ev.target && ev.target.getAttribute("data-consent");
       if (!choice) return;
-      try { localStorage.setItem("jafb-consent", choice); } catch (e) {}
-      if (window.gtag) window.gtag("consent", "update", { analytics_storage: choice });
+      try { localStorage.setItem("jafb-consent", choice); if (ADS) localStorage.setItem(ADS.key, choice); } catch (e) {}
+      if (window.gtag) window.gtag("consent", "update", ADS ? { analytics_storage: choice, ad_storage: choice, ad_user_data: choice, ad_personalization: choice } : { analytics_storage: choice });
+      if (ADS && choice === "granted") loadAds();
       box.hidden = true;
     });
   }
+  if (ADS) { var okAds = null; try { okAds = localStorage.getItem(ADS.key); } catch (e) {} if (okAds === "granted") loadAds(); }
+
+  // ----- clique que sai para o Etsy (27/12): evento "etsy_click" no Google Analytics e, com anuncio aceito, no Pinterest e no Bing -----
+  document.addEventListener("click", function (ev) {
+    var a = ev.target && ev.target.closest ? ev.target.closest("a[href*='etsy.com']") : null;
+    if (!a) return;
+    if (window.gtag) window.gtag("event", "etsy_click", { link_url: a.href, transport_type: "beacon" });
+    if (adsLoaded) {
+      if (window.pintrk) window.pintrk("track", "lead", { lead_type: "etsy_click" });
+      if (window.uetq) window.uetq.push("event", "etsy_click", {});
+    }
+  });
 
   // ----- menu mobile -----
   var toggle = document.querySelector(".nav-toggle");

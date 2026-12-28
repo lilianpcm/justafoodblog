@@ -5,8 +5,10 @@
 <script>
 // Google tag (Analytics) com consentimento: nada de cookie até a pessoa aceitar no aviso.
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
-var enC=null;try{enC=localStorage.getItem("jafb-consent")}catch(e){}
-gtag("consent","default",{analytics_storage:enC==="granted"?"granted":"denied",ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied"});
+var enC=null,enA=null;try{enC=localStorage.getItem("jafb-consent");enA=localStorage.getItem("jafb-ads")}catch(e){}
+// 27/12: publicidade so com ID em site.json > ads E aceite no aviso (chave propria, para o aviso voltar a perguntar a quem aceitou antes de existir anuncio)
+var adC=false&&enA==="granted"?"granted":"denied";
+gtag("consent","default",{analytics_storage:enC==="granted"?"granted":"denied",ad_storage:adC,ad_user_data:adC,ad_personalization:adC});
 gtag("js",new Date());
 </script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-EQPJXG0P7D"></script>
@@ -478,7 +480,7 @@ h3,h4{font-weight:700}
 .btn .icon{color:inherit}
 .hcard__media--photo{background:none}.hcard__media--photo img{mix-blend-mode:normal;object-fit:cover;padding:0;width:100%;height:100%}</style>
 <script>document.documentElement.className="js"</script>
-<script src="/assets/js/site.459ff4a7.js" defer></script>
+<script src="/assets/js/site.baca0927.js" defer></script>
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/assets/brand/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
