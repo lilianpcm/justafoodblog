@@ -2,16 +2,20 @@
 <html lang="en" class="no-js">
 <head>
 <meta charset="utf-8">
-{% if site.google_tag %}<script>
+{% set adsOn = site.ads and (site.ads.google_ads or site.ads.pinterest_tag or site.ads.bing_uet) %}{% if site.google_tag %}<script>
 // Google tag (Analytics) com consentimento: nada de cookie até a pessoa aceitar no aviso.
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
-var enC=null;try{enC=localStorage.getItem("jafb-consent")}catch(e){}
-gtag("consent","default",{analytics_storage:enC==="granted"?"granted":"denied",ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied"});
+var enC=null,enA=null;try{enC=localStorage.getItem("jafb-consent");enA=localStorage.getItem("jafb-ads")}catch(e){}
+// 27/12: publicidade so com ID em site.json > ads E aceite no aviso (chave propria, para o aviso voltar a perguntar a quem aceitou antes de existir anuncio)
+var adC={{ "true" if adsOn else "false" }}&&enA==="granted"?"granted":"denied";
+gtag("consent","default",{analytics_storage:enC==="granted"?"granted":"denied",ad_storage:adC,ad_user_data:adC,ad_personalization:adC});
 gtag("js",new Date());
 </script>
 {% if site.google_tag.slice(0, 2) == "G-" %}<script async src="https://www.googletagmanager.com/gtag/js?id={{ site.google_tag }}"></script>
-<script>gtag("config","{{ site.google_tag }}");</script>{% else %}<script async src="https://www.googletagmanager.com/gtm.js?id={{ site.google_tag }}"></script>{% endif %}{% endif %}
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>gtag("config","{{ site.google_tag }}");</script>{% else %}<script>dataLayer.push({"gtm.start":new Date().getTime(),event:"gtm.js"});</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id={{ site.google_tag }}"></script>{% endif %}{% endif %}
+{% if adsOn %}<script>window.SITE_ADS={google_ads:"{{ site.ads.google_ads }}",pinterest_tag:"{{ site.ads.pinterest_tag }}",bing_uet:"{{ site.ads.bing_uet }}",key:"jafb-ads"};</script>
+{% endif %}<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ headTitle }}</title>
 <meta name="description" content="{{ metaDescription }}">
 {% if page.url and not is404 %}<link rel="canonical" href="{{ site.url }}{{ page.url }}">{% endif %}
@@ -108,7 +112,7 @@ gtag("js",new Date());
   </div>
 </footer>
 {% if site.google_tag %}<div class="consent" id="consent" role="region" aria-label="Cookie notice" hidden>
-  <p>We use cookies for anonymous visit statistics. See our <a href="/privacy/">privacy policy</a>.</p>
+  <p>{% if adsOn %}We use cookies for visit statistics and, if you accept, to measure and show our ads. See our <a href="/privacy/">privacy policy</a>.{% else %}We use cookies for anonymous visit statistics. See our <a href="/privacy/">privacy policy</a>.{% endif %}</p>
   <div class="consent__btns"><button type="button" class="btn btn--navy" data-consent="granted">Accept</button><button type="button" class="btn-ghost" data-consent="denied">Decline</button></div>
 </div>{% endif %}
 </body>

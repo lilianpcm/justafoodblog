@@ -16,7 +16,13 @@ We use Google Analytics to see how many people visit the site and which pages ar
 - **If you accept,** Google Analytics stores cookies in your browser to count visits and pages viewed.
 - **If you decline,** no analytics cookies are stored. Google may still receive basic, cookieless signals (such as a page view) that it uses to estimate totals without identifying you.
 
-We do not use advertising cookies, and we do not sell your data. To change your choice, clear this site's data in your browser settings; the notice will appear again. Learn more in [Google's privacy policy](https://policies.google.com/privacy).
+{% if site.ads and (site.ads.google_ads or site.ads.pinterest_tag or site.ads.bing_uet) %}We do not sell your data.
+
+## Advertising (only if you accept)
+
+If you accept cookies, we also load tags from the advertising services we use ({% if site.ads.google_ads %}Google Ads{% endif %}{% if site.ads.pinterest_tag %}{% if site.ads.google_ads %}, {% endif %}Pinterest{% endif %}{% if site.ads.bing_uet %}{% if site.ads.google_ads or site.ads.pinterest_tag %}, {% endif %}Microsoft Advertising{% endif %}). They set cookies to measure visits that come from our ads and to show our ads to people who have visited this site. If you decline, these tags are not loaded.
+
+{% else %}We do not use advertising cookies, and we do not sell your data.{% endif %} To change your choice, clear this site's data in your browser settings; the notice will appear again. Learn more in [Google's privacy policy](https://policies.google.com/privacy).
 
 ## Your email address (free printable)
 
